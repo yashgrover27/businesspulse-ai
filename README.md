@@ -2,6 +2,8 @@
 
 **From raw business data to actionable business decisions.**
 
+**Live dashboard:** https://businesspulse-yash.streamlit.app
+
 A decision support dashboard for a multi-country retailer: why revenue changed, which products have weak margins, and what to do next.
 
 > The data is **synthetic** (SQLBI Contoso). Findings show the method, not real market insights. No machine learning model is used; results come from SQL, statistics and rules.
