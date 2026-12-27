@@ -49,3 +49,6 @@ See [docs/dataset.md](docs/dataset.md) and [docs/DATA_LICENSE.txt](docs/DATA_LIC
 - Gross profit only; no operating costs or returns.
 - Inactive customers are not confirmed churn.
 - Anomaly detection and cohort analysis are not built yet.
+
+---
+Prepared by **Yash Grover** · [GitHub](https://github.com/yashgrover27)

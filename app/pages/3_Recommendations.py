@@ -81,3 +81,5 @@ report = pd.DataFrame(cards, columns=["Recommendation", "Problem", "Evidence",
                                       "Scenario", "Action"])
 st.download_button("Download recommendations (CSV)", report.to_csv(index=False),
                    "recommendations.csv", "text/csv")
+
+st.sidebar.caption("Prepared by Yash Grover")
