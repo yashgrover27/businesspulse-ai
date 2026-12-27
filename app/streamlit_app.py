@@ -1,4 +1,4 @@
-"""BusinessPulse AI: Executive Overview."""
+"""BusinessPulse: Executive Overview."""
 from pathlib import Path
 
 import pandas as pd
@@ -18,8 +18,8 @@ def load_data() -> pd.DataFrame:
     return df
 
 
-st.set_page_config(page_title="BusinessPulse AI", page_icon="📊", layout="wide")
-st.title("📊 BusinessPulse AI")
+st.set_page_config(page_title="BusinessPulse", page_icon="📊", layout="wide")
+st.title("📊 BusinessPulse")
 st.caption("Executive Overview · Synthetic Contoso data · Profit means gross profit")
 
 try:

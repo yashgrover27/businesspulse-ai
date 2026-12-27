@@ -1,4 +1,4 @@
-# BusinessPulse AI
+# BusinessPulse
 
 **From raw business data to actionable business decisions.**
 
