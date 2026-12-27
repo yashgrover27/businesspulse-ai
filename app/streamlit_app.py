@@ -59,3 +59,5 @@ st.plotly_chart(px.bar(category.sort_values("Revenue"), x="Revenue", y="Category
                        orientation="h", labels={"CategoryName": ""}))
 st.download_button("Download category report (CSV)",
                    category.to_csv(index=False), "category_revenue.csv", "text/csv")
+
+st.sidebar.caption("Prepared by Yash Grover")

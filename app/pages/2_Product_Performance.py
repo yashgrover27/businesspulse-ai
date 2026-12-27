@@ -46,3 +46,5 @@ st.download_button("Download list (CSV)", table.to_csv(index=False),
 
 st.info("Suggested action: review pricing and supplier cost for these products. "
         "They are still profitable; the effect of any price change is untested.")
+
+st.sidebar.caption("Prepared by Yash Grover")

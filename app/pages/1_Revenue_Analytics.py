@@ -66,3 +66,5 @@ st.info(f"Revenue {direction} by ${abs(total):,.0f}. {mover.CategoryName} accoun
         "This shows where the change happened, not why customers bought differently.")
 st.download_button("Download comparison (CSV)", cat.to_csv(index=False),
                    f"category_change_{base}_{target}.csv", "text/csv")
+
+st.sidebar.caption("Prepared by Yash Grover")
